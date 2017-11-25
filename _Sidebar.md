@@ -1,2 +1,2 @@
-* [Home](https://github.com/sashaouellet/SDMTools/wiki/SDMTools-Documentation)
+* [Home](https://github.com/sashaouellet/SDMTools/wiki)
 * [Installation](https://github.com/sashaouellet/SDMTools/wiki/Installation)
